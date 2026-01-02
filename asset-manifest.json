@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/demo-safari-website/static/css/main.653cd2a6.css",
+    "main.js": "/demo-safari-website/static/js/main.6bf6d5df.js",
+    "index.html": "/demo-safari-website/index.html",
+    "main.653cd2a6.css.map": "/demo-safari-website/static/css/main.653cd2a6.css.map",
+    "main.6bf6d5df.js.map": "/demo-safari-website/static/js/main.6bf6d5df.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.653cd2a6.css",
+    "static/js/main.6bf6d5df.js"
+  ]
+}
