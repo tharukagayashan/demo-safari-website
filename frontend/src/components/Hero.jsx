@@ -8,7 +8,7 @@ const Hero = ({ heroData }) => {
   };
 
   return (
-    <section className="relative h-screen overflow-hidden">
+    <section className="relative h-screen overflow-hidden mt-16">
       {/* Background Image with Overlay */}
       <div className="absolute inset-0">
         <img 

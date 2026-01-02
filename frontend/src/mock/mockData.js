@@ -168,13 +168,15 @@ export const facilitiesData = [
     id: 5,
     title: "Parking",
     description: "Paid multi-storey parking available on-site",
-    icon: "ParkingSquare"
+    icon: "ParkingSquare",
+    image: "https://images.pexels.com/photos/15158145/pexels-photo-15158145.jpeg"
   },
   {
     id: 6,
     title: "Gift Shop",
     description: "Souvenir shop with wildlife-themed merchandise",
-    icon: "ShoppingBag"
+    icon: "ShoppingBag",
+    image: "https://images.pexels.com/photos/6119142/pexels-photo-6119142.jpeg"
   }
 ];
 
@@ -244,6 +246,7 @@ export const planVisitData = {
     "By Public Transport: Take bus service 927 from Choa Chu Kang MRT or Ang Mo Kio MRT",
     "By Taxi/Grab: Direct drop-off at main entrance"
   ],
+  location: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3976.087215044013!2d103.81523401538842!3d1.404635737472087!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31da17a4fb91aee1%3A0x14e80f3f2aca7762!2sNight%20Safari%20Singapore!5e0!3m2!1sen!2ssg!4v1704345600000!5m2!1sen!2ssg",
   nearbyAttractions: [
     "Mandai Wildlife Reserve",
     "Singapore Zoo",

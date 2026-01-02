@@ -3,6 +3,7 @@ import { Card } from '../components/ui/card';
 import { MapPin, Navigation, Lightbulb, Compass } from 'lucide-react';
 
 const PlanVisit = ({ planVisitData }) => {
+  const mapUrl = planVisitData.location;
   return (
     <section id="plan" className="py-24 bg-slate-900 text-white">
       <div className="container mx-auto px-4 max-w-7xl">
@@ -60,7 +61,7 @@ const PlanVisit = ({ planVisitData }) => {
 
               <div className="grid grid-cols-2 gap-3">
                 {planVisitData.nearbyAttractions.map((attraction, index) => (
-                  <div 
+                  <div
                     key={index}
                     className="p-4 bg-slate-700/50 rounded-lg hover:bg-slate-700 transition-colors text-center"
                   >
@@ -94,15 +95,65 @@ const PlanVisit = ({ planVisitData }) => {
         </div>
 
         {/* Map Placeholder */}
-        <Card className="mt-8 bg-slate-800 border-slate-700 p-8">
-          <div className="aspect-video bg-slate-700 rounded-lg flex items-center justify-center">
-            <div className="text-center space-y-2">
-              <MapPin className="h-12 w-12 text-emerald-400 mx-auto" />
-              <p className="text-white font-semibold">Interactive Map</p>
-              <p className="text-slate-400 text-sm">80 Mandai Lake Rd, Singapore 729826</p>
+        <Card className="mt-10 bg-slate-900/80 border border-slate-700 rounded-2xl overflow-hidden shadow-xl">
+
+          {/* Map Wrapper */}
+          <div className="relative w-full h-[420px]">
+
+            {/* Google Map */}
+            <iframe
+              src={mapUrl}
+              className="absolute inset-0 w-full h-full"
+              style={{ border: 0 }}
+              allowFullScreen
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+              title="Night Safari Location"
+            />
+
+            {/* Gradient Overlay for readability */}
+            <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent" />
+
+            {/* Floating Info Card */}
+            <div className="absolute bottom-6 left-6 right-6 md:left-10 md:right-auto md:max-w-md
+                    bg-slate-900/90 backdrop-blur-md border border-slate-700
+                    rounded-xl p-5 shadow-2xl">
+
+              <div className="flex items-start gap-4">
+                <div className="bg-emerald-500/20 p-3 rounded-lg">
+                  <MapPin size={24} className="text-emerald-400" />
+                </div>
+
+                <div className="space-y-1">
+                  <h3 className="text-white font-semibold text-lg">
+                    Night Safari Singapore
+                  </h3>
+                  <p className="text-slate-300 text-sm">
+                    80 Mandai Lake Rd, Singapore 729826
+                  </p>
+                  <p className="text-slate-400 text-xs">
+                    Opens daily from 7:15 PM
+                  </p>
+                </div>
+              </div>
+
+              {/* CTA */}
+              <div className="mt-4">
+                <a
+                  href="https://www.google.com/maps/dir/?api=1&destination=80+Mandai+Lake+Rd+Singapore+729826"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 text-sm font-medium
+                     text-emerald-400 hover:text-emerald-300 transition"
+                >
+                  Get Directions →
+                </a>
+              </div>
             </div>
           </div>
+
         </Card>
+
       </div>
     </section>
   );
